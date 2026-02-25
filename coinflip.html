@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Coin Flip Simulator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        #result {
+            font-size: 24px;
+            margin: 20px 0;
+            color: #007bff;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+    <h1>Custom Coin Flip Simulator</h1>
+    <p>Click the button to flip the coin!</p>
+    <button onclick="flipCoin()">Flip Coin</button>
+    <div id="result"></div>
+
+    <script>
+        function flipCoin() {
+            const sides = ["we're cooked", "we're so back"];
+            const randomIndex = Math.floor(Math.random() * 2);
+            document.getElementById('result').innerText = sides[randomIndex];
+        }
+    </script>
+</body>
+</html>
